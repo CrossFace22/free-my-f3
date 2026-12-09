@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement to Free My F3.
+title: "[Suggestion] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would you like to add or improve?
+      description: Explain your suggestion and how it would help you use the debug screen.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples or references
+      description: Add screenshots, sketches, or examples if they help explain your idea.

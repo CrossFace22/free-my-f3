@@ -1,0 +1,61 @@
+name: Crash report
+description: The game closes or crashes while using Free My F3.
+title: "[Crash] "
+labels: ["bug"]
+body:
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: Minecraft version
+      placeholder: "26.4"
+    validations:
+      required: true
+  - type: input
+    id: mod-version
+    attributes:
+      label: Free My F3 version
+      placeholder: "1.0.4"
+    validations:
+      required: true
+  - type: input
+    id: fabric-versions
+    attributes:
+      label: Fabric Loader and Fabric API versions
+      placeholder: "Loader 0.20.1, Fabric API 0.169.2+26.4"
+  - type: dropdown
+    id: graphics-backend
+    attributes:
+      label: Graphics backend
+      description: Choose the backend the game actually uses, if you know it.
+      options:
+        - OpenGL
+        - Vulkan
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Operating system, GPU, and driver version
+      description: Include what you know. You can find these details in the crash report.
+      placeholder: "Windows 11, NVIDIA RTX 4070, driver 596.36"
+  - type: textarea
+    id: trigger
+    attributes:
+      label: What were you doing when it crashed?
+      description: Describe what happened and how to trigger it, if you can reproduce it.
+      placeholder: "I joined a world and pressed F3. The game closed before the overlay appeared."
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Crash report or latest.log
+      description: Attach the full report from crash-reports, or logs/latest.log if there is no crash report. Drag the file into this field, or paste a link to the full log.
+    validations:
+      required: true
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Other installed mods
+      description: Attach or paste your mod list. Mention if the crash also happens with only Free My F3 and Fabric API installed.

@@ -1,0 +1,47 @@
+name: Bug report
+description: Something looks wrong or does not work as expected.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: Minecraft and Free My F3 versions
+      placeholder: "Minecraft 26.4, Free My F3 1.0.4"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Debug Options.
+        2. Click Configuration.
+        3. Drag a panel.
+    validations:
+      required: true
+  - type: dropdown
+    id: graphics-backend
+    attributes:
+      label: Graphics backend
+      options:
+        - OpenGL
+        - Vulkan
+        - Not sure
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots, video, or logs
+      description: Drag files here or paste links that show the problem.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Other mods and settings
+      description: Include your mod list and any relevant settings, such as GUI scale or the selected debug profile.
